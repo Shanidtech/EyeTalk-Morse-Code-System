@@ -4,12 +4,6 @@
        width="100%">
 </p>
 
-<p align="center">
-  <img src="docs/assets/eyetalk-animated.gif"
-       alt="EyeTalk Animated Hero"
-       width="85%">
-</p>
-
 <h1 align="center">EyeTalk – AI-Powered Assistive Communication System</h1>
 
 <p align="center">
@@ -30,45 +24,20 @@
 
 ## Table of Contents
 
-- [Project Overview](#project-overview)
-- [Problem Statement](#problem-statement)
-- [Project Objectives](#project-objectives)
-- [Existing System](#existing-system)
-- [Proposed System](#proposed-system)
-- [Key Features](#key-features)
-- [Modules](#modules)
-  - [User Management Module](#user-management-module)
-  - [Guardian Management Module](#guardian-management-module)
-  - [Admin Management Module](#admin-management-module)
-  - [EyeTalk Communication Module](#eyetalk-communication-module)
-  - [Learning Module](#learning-module)
-  - [Learning Game](#learning-game)
-  - [Personalized Settings](#personalized-settings)
-- [Technology Stack](#technology-stack)
-- [System Architecture](#system-architecture)
-- [Detailed Architecture](#detailed-architecture)
-- [Eye-Blink Detection Workflow](#eye-blink-detection-workflow)
-- [Morse Code Processing Workflow](#morse-code-processing-workflow)
-- [Database Design](#database-design)
-- [Entity Relationship Diagram](#entity-relationship-diagram)
-- [Project Directory Structure](#project-directory-structure)
-- [Installation Prerequisites](#installation-prerequisites)
-- [Windows Installation Guide](#windows-installation-guide)
-- [Virtual Environment Setup](#virtual-environment-setup)
-- [Dependency Installation](#dependency-installation)
-- [Environment Configuration](#environment-configuration)
-- [Database Migration](#database-migration)
-- [Running the Application](#running-the-application)
-- [Webcam Permission Setup](#webcam-permission-setup)
-- [Testing and Verification](#testing-and-verification)
-- [Security Implementation](#security-implementation)
-- [Troubleshooting](#troubleshooting)
-- [Future Enhancements](#future-enhancements)
-- [Contributing](#contributing)
-- [License](#license)
-- [Acknowledgements](#acknowledgements)
-- [Developer Information](#developer-information)
-
+<p align="center">
+  <a href="#project-overview">Overview</a> •
+  <a href="#problem-statement">Problem</a> •
+  <a href="#key-features">Features</a> •
+  <a href="#modules">Modules</a> •
+  <a href="#technology-stack">Tech Stack</a> •
+  <a href="#system-architecture">Architecture</a> •
+  <a href="#database-design">Database</a> •
+  <a href="#installation-prerequisites">Installation</a> •
+  <a href="#testing-and-verification">Testing</a> •
+  <a href="#security-implementation">Security</a> •
+  <a href="#contributing">Contributing</a> •
+  <a href="#license">License</a>
+</p>
 ---
 
 ## Project Overview
@@ -76,6 +45,13 @@
 **EyeTalk** is a web-based assistive communication system built with **Django**, **OpenCV**, and **MediaPipe Face Mesh**. It enables individuals with severe motor impairments—such as paraplegia, quadriplegia, or hemiplegia—to communicate using intentional eye blinks captured through a standard webcam. Blink durations are measured, classified into Morse code dots (`.`) and dashes (`-`), decoded into readable text, and stored or managed within a role-based platform supporting **Users**, **Guardians**, and **Administrators**.
 
 > **Technical Note:** While titled *EyeTalk – AI-Powered Assistive Communication System*, its core detection pipeline is a **computer-vision-based eye-blink communication system** powered by **MediaPipe Face Mesh** facial landmark tracking and **OpenCV** frame processing, paired with deterministic duration-based Morse code classification.
+
+
+<p align="center">
+  <img src="docs/assets/eyetalk-animated.gif"
+       alt="EyeTalk Animated Hero"
+       width="85%">
+</p>
 
 ---
 
