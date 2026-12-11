@@ -1,0 +1,79 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ guardian.username }} - Profile</title>
+  <link rel="stylesheet" href="{% static 'css/profile_edit.css' %}">
+</head>
+<body>
+
+  <div class="wrap">
+    <div class="profile-card">
+
+      <a class="back-btn" href="{{ back_url }}">Back</a>
+
+      <div class="left-col">
+        <div class="profile-pic">
+          <img src="{% if guardian.image %}{{ guardian.image.url }}{% else %}{% static 'images/profile icon.jpg' %}{% endif %}" alt="Profile Photo">
+        </div>
+
+        <div class="avatar-meta">
+          <div class="name">{{ guardian.username }}</div>
+          <div class="subtitle">{{ guardian.email }}</div>
+          <a class="edit-icon" href="{% url 'guardian_edit_profile' %}">Edit</a>
+        </div>
+      </div>
+
+      <div class="right-col">
+        <div class="card-head">
+          <h3>Profile Details</h3>
+        </div>
+
+        <p class="bio">Review your guardian details here and use Edit when you need to update them.</p>
+
+        <div class="info-grid">
+          <div class="row">
+            <label>Full name</label>
+            <div class="value">{{ guardian.fullname }}</div>
+          </div>
+
+          <div class="row">
+            <label>Age</label>
+            <div class="value">{{ guardian.age }}</div>
+          </div>
+
+          <div class="row">
+            <label>Phone</label>
+            <div class="value">{{ guardian.phone }}</div>
+          </div>
+
+          <div class="row">
+            <label>Gender</label>
+            <div class="value">
+              {% if guardian.gender == 'M' %}Male
+              {% elif guardian.gender == 'F' %}Female
+              {% elif guardian.gender == 'O' %}Other
+              {% else %}Not specified
+              {% endif %}
+            </div>
+          </div>
+
+          <div class="row full">
+            <label>Address</label>
+            <div class="value">{{ guardian.address }}</div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <a class="btn save-btn" href="{% url 'guardian_edit_profile' %}">Edit Profile</a>
+          <a class="btn save-btn" href="{% url 'logout' %}" onclick="return confirm('Are you sure?');">Logout</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <script src="{% static 'js/profile_edit.js' %}"></script>
+</body>
+</html>
